@@ -26,8 +26,9 @@ namespace Airbnb.Lottie
         [Export("loopAnimationCount")]
         nfloat LoopAnimationCount { get; set; }
         
-        // @property (nonatomic, strong) CompatibleAnimation * _Nullable
-        [Export("compatibleAnimation")]
+        // @property (nonatomic, strong) CompatibleAnimation * _Nullable;
+        [Export("compatibleAnimation", ArgumentSemantic.Strong)]
+        [NullAllowed]
         CompatibleAnimation? CompatibleAnimation { get; set; }
         
         // - (nonnull instancetype)initWithCompatibleAnimation:(CompatibleAnimation * _Nonnull)compatibleAnimation;
